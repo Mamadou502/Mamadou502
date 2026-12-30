@@ -10,6 +10,7 @@ Third-year **Statistical Analyst (Data Science track)** student at ENSAE Pierre 
 | [Determinants of the HDI (177 countries)](https://github.com/Mamadou502/hdi-determinants) | OLS, VIF, stepwise, RESET, White and Chow tests, robust standard errors, out-of-sample prediction | R |
 | [Composite development index (127 countries)](https://github.com/Mamadou502/composite-development-index) | PCA, hierarchical clustering, K-means, silhouette, discriminant analysis, cross-validation | R |
 | [NEET youth in Senegal](https://github.com/Mamadou502/neet-senegal) | ILO indicators, complex survey design, 22,725 young people (ERI-ESI) | Stata |
+| [Sentiment analysis of French film reviews](https://github.com/Mamadou502/allocine-sentiment-nlp) | NLP: TF-IDF, Word2Vec, FastText, logistic regression (12,000 Allociné reviews) | Python |
 
 **Tools:** R, Python, Stata, SPSS, SQL, Excel/VBA, Power BI
 
